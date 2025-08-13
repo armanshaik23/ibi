@@ -1,0 +1,7 @@
+<<<<<<< SEARCH
+                <h1>Build Beautiful Digital Experiences</h1>
+                <p>We create stunning websites and applications that drive results and elevate your brand presence in the digital landscape.</p>
+=======
+                <h1>Transform Your Digital Presence</h1>
+                <p>We craft high-performance websites and web applications that convert visitors into customers and elevate your online brand identity through strategic design.</p>
+>>>>>>> REPLACE

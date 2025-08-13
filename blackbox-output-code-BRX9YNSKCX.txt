@@ -1,0 +1,5 @@
+<<<<<<< SEARCH
+                <img src="https://placehold.co/800x450" alt="Team of diverse professionals collaborating in a modern office workspace with laptops and whiteboards" style="width: 100%; border-radius: 10px; margin-bottom: 30px;">
+=======
+                <img src="https://placehold.co/800x450/webp?text=Nexus+Team" alt="Our team of web developers and designers collaborating in a bright, modern office space" style="width: 100%; border-radius: 10px; margin-bottom: 30px;">
+>>>>>>> REPLACE

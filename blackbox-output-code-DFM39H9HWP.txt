@@ -1,0 +1,7 @@
+<<<<<<< SEARCH
+                <h2>Our Core Features</h2>
+                <p>Everything you need to succeed in today's digital world</p>
+=======
+                <h2>Premium Features</h2>
+                <p>Cutting-edge solutions tailored to drive your business forward</p>
+>>>>>>> REPLACE

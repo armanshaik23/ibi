@@ -1,0 +1,5 @@
+<<<<<<< SEARCH
+                    <p>"Nexus completely transformed our digital presence. Their team delivered beyond our expectations with a website that not only looks fantastic but has significantly increased our conversion rates."</p>
+=======
+                    <p>"Working with Nexus was a game-changer for our business. Within 3 months of launching our new website, we saw a 42% increase in online conversions and a 28% boost in average order value. Their strategic approach to UX design and conversion optimization delivered measurable results from day one."</p>
+>>>>>>> REPLACE

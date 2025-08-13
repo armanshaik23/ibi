@@ -1,0 +1,5 @@
+<<<<<<< SEARCH
+                <p>&copy; 2023 Nexus. All rights reserved.</p>
+=======
+                <p>&copy; 2024 Nexus. All rights reserved.</p>
+>>>>>>> REPLACE

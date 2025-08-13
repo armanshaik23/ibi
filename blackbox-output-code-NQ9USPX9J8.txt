@@ -1,0 +1,20 @@
+
+2. Add a new feature card to the features section:
+
+```diff
+<<<<<<< SEARCH
+                </div>
+            </div>
+        </div>
+=======
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Performance Tracking</h3>
+                    <p>Real-time analytics and reporting to measure your digital success.</p>
+                </div>
+            </div>
+        </div>
+>>>>>>> REPLACE
